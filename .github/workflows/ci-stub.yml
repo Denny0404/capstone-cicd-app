@@ -1,0 +1,11 @@
+name: CI (stub)
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+jobs:
+  echo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "CI stub running. Real tests will be added in Step 4."
